@@ -1,0 +1,1 @@
+Adicione jumpscare.mp3 nesta pasta. Sem audio, o jumpscare visual funciona normalmente.
