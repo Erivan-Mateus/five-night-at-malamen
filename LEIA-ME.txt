@@ -1,0 +1,2 @@
+V0.17 Mobile PWA
+Publique o conteúdo desta pasta em hospedagem HTTPS (ex. GitHub Pages). Abra o endereço no Chrome Android e use Instalar jogo ou menu > Adicionar à tela inicial. No iPhone, Safari > Compartilhar > Adicionar à Tela de Início. Aguarde o primeiro carregamento completo para uso offline. Gire o aparelho na horizontal. Não é um APK.
